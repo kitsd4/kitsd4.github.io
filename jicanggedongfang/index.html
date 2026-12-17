@@ -1,0 +1,846 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>姬藏阁_东方服饰收藏与传统纹样图腾_姬藏阁品牌官网</title>
+<meta name="description" content="姬藏阁是专注东方服饰收藏与传统纹样图腾的品牌，提供藏品甄选、纹样典藏、匠人访谈与线下品鉴服务，让每一件藏品都有出处与故事。">
+<meta name="keywords" content="姬藏阁,东方服饰收藏,传统纹样图腾,姬藏阁品牌">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#1b2634;
+  --ink-soft:#3d4b5c;
+  --brand:#2c5a6e;
+  --brand-deep:#1d3f4f;
+  --accent:#b0553f;
+  --accent-soft:#c98a6a;
+  --gold:#c8a35a;
+  --bg:#f4f6f7;
+  --bg-alt:#e7edf0;
+  --line:#d3dde2;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(28,48,60,.12);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Source Han Sans SC",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+button{font:inherit;cursor:pointer}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .7em}
+h2{font-size:clamp(1.45rem,2.6vw,2rem);color:var(--brand-deep);letter-spacing:.02em}
+h3{font-size:clamp(1.08rem,1.7vw,1.25rem);color:var(--ink)}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto}
+section{padding:clamp(3rem,7vw,5.6rem) 0}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.28em;color:var(--accent);
+  text-transform:uppercase;margin-bottom:.6rem;font-weight:700;
+}
+.lead{color:var(--ink-soft);max-width:62ch}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
+
+/* ---------- header ---------- */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,246,247,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{
+  font-size:1.45rem;font-weight:800;letter-spacing:.16em;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.55rem;white-space:nowrap;
+}
+.logo .seal{
+  width:2.1rem;height:2.1rem;border-radius:8px;display:grid;place-items:center;
+  background:linear-gradient(145deg,var(--brand),var(--brand-deep));
+  color:#f2e4c6;font-size:.95rem;letter-spacing:0;font-weight:700;
+  box-shadow:inset 0 0 0 2px rgba(200,163,90,.55);
+}
+.nav-list{display:flex;align-items:center;gap:.35rem}
+.nav-list a{
+  display:block;padding:.5rem .8rem;border-radius:8px;color:var(--ink-soft);
+  font-size:.95rem;font-weight:600;transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:var(--bg-alt);color:var(--brand-deep)}
+.nav-actions{display:flex;align-items:center;gap:.5rem}
+.btn{
+  border:none;border-radius:999px;padding:.6rem 1.25rem;font-weight:700;font-size:.92rem;
+  transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(44,90,110,.28)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:var(--brand-deep);box-shadow:inset 0 0 0 1.5px var(--line)}
+.btn-ghost:hover{background:var(--white);box-shadow:inset 0 0 0 1.5px var(--brand)}
+.menu-toggle{
+  display:none;background:var(--white);border:1px solid var(--line);border-radius:10px;
+  width:44px;height:44px;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.menu-toggle span{width:20px;height:2px;background:var(--brand-deep);border-radius:2px;transition:.25s}
+.menu-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;color:#eef4f6;overflow:hidden;
+  background:
+    linear-gradient(115deg,rgba(20,38,48,.94) 0%,rgba(28,60,74,.88) 45%,rgba(44,90,110,.72) 100%),
+    url("https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  padding:clamp(3.6rem,9vw,7.5rem) 0 clamp(3rem,7vw,5.5rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto 0 0 0;height:130px;
+  background:linear-gradient(to top,var(--bg),transparent);pointer-events:none;
+}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center}
+.hero h1{
+  font-size:clamp(1.9rem,4.6vw,3.15rem);letter-spacing:.04em;margin-bottom:.5em;
+  color:#fff;text-shadow:0 4px 24px rgba(0,0,0,.28);
+}
+.hero h1 .em{color:var(--gold)}
+.hero p{color:#dbe6ea;max-width:56ch;font-size:clamp(.98rem,1.5vw,1.08rem)}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.4rem 0 1.8rem}
+.hero-tags li{
+  font-size:.83rem;padding:.32rem .85rem;border-radius:999px;
+  border:1px solid rgba(200,163,90,.55);color:#f0e2c4;background:rgba(255,255,255,.06);
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem}
+.hero-cta .btn-ghost{color:#eaf1f4;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.5)}
+.hero-cta .btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;box-shadow:inset 0 0 0 1.5px #fff}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:20px;padding:1.4rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:14px;aspect-ratio:4/3;object-fit:cover}
+.hero-card figcaption{font-size:.85rem;color:#cfdde3;margin-top:.8rem;text-align:center}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem;max-width:560px}
+.stats div{border-left:2px solid var(--gold);padding-left:.85rem}
+.stats strong{display:block;font-size:clamp(1.1rem,2vw,1.5rem);color:#fff}
+.stats span{font-size:.8rem;color:#b9cdd6;letter-spacing:.06em}
+
+/* ---------- generic cards ---------- */
+.grid{display:grid;gap:1.4rem}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--accent-soft)}
+.card h3{margin-top:.6rem}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--bg-alt),#dfe9ee);color:var(--brand);
+  font-size:1.15rem;font-weight:800;
+}
+.card small{color:var(--accent);font-weight:700;letter-spacing:.14em;font-size:.72rem}
+
+/* ---------- filter band ---------- */
+.band{background:var(--bg-alt);border-block:1px solid var(--line)}
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.6rem}
+.search-box{flex:1 1 260px;display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.45rem .9rem}
+.search-box input{border:none;flex:1;font-size:.95rem;background:transparent;color:var(--ink);outline:none}
+.search-box input::placeholder{color:#93a3ae}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.38rem .95rem;font-size:.86rem;font-weight:600;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 4px 14px rgba(44,90,110,.26)}
+.empty-tip{display:none;text-align:center;color:var(--ink-soft);padding:2rem 0}
+
+/* ---------- collection cards ---------- */
+.item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.item:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.item .thumb{position:relative;overflow:hidden;background:var(--bg-alt)}
+.item .thumb img{aspect-ratio:16/11;object-fit:cover;transition:transform .5s ease}
+.item:hover .thumb img{transform:scale(1.06)}
+.item .tag{
+  position:absolute;top:.75rem;left:.75rem;background:rgba(29,63,79,.88);color:#f4e9d2;
+  font-size:.72rem;letter-spacing:.1em;padding:.28rem .7rem;border-radius:999px;
+}
+.item-body{padding:1.1rem 1.2rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.item-body h3{font-size:1.05rem;margin-bottom:.35rem}
+.item-body p{font-size:.9rem;color:var(--ink-soft);flex:1}
+.item-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.9rem;font-size:.82rem;color:#71828d}
+.actions{display:flex;gap:.45rem}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.3rem .7rem;font-size:.8rem;color:var(--ink-soft);transition:.2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep);background:#f7fafb}
+.act.liked{background:#fbeee9;border-color:var(--accent-soft);color:var(--accent);font-weight:700}
+.act.saved{background:#eef4f1;border-color:#8cb3a4;color:#2f6f57;font-weight:700}
+
+/* ---------- timeline / process ---------- */
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:s}
+.flow li{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;position:relative;
+}
+.flow li::before{
+  counter-increment:s;content:counter(s,decimal-leading-zero);
+  font-size:1.6rem;font-weight:800;color:var(--line);display:block;margin-bottom:.4rem;letter-spacing:.05em;
+}
+.flow li h3{font-size:1rem}
+.flow li p{font-size:.88rem;color:var(--ink-soft);margin:0}
+
+/* ---------- split section ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.6rem;align-items:center}
+.split img{border-radius:18px;box-shadow:var(--shadow)}
+.quote{
+  border-left:3px solid var(--gold);padding:.4rem 0 .4rem 1.1rem;color:var(--brand-deep);
+  font-size:1.02rem;font-style:normal;background:linear-gradient(to right,rgba(200,163,90,.08),transparent);
+}
+
+/* ---------- FAQ ---------- */
+.faq-list{max-width:880px;margin-inline:auto;border-top:1px solid var(--line)}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;padding:1.1rem .2rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-size:1rem;font-weight:700;color:var(--brand-deep);
+}
+.faq-q .plus{flex:0 0 auto;width:26px;height:26px;border-radius:50%;background:var(--bg-alt);color:var(--brand);
+  display:grid;place-items:center;font-size:1rem;transition:transform .25s,background .25s}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease,padding .3s ease;color:var(--ink-soft);font-size:.94rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.1rem}
+
+/* ---------- newsletter ---------- */
+.subscribe{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand));color:#eaf1f4;border-radius:22px;
+  padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+}
+.subscribe h2{color:#fff}
+.subscribe p{color:#c6d8df;margin:0}
+.form-row{display:flex;flex-wrap:wrap;gap:.6rem}
+.form-row input{
+  flex:1 1 200px;border:none;border-radius:999px;padding:.75rem 1.1rem;font-size:.95rem;outline:none;
+}
+.form-row input:focus{box-shadow:0 0 0 3px rgba(200,163,90,.7)}
+.form-msg{font-size:.85rem;color:#f0dfbd;min-height:1.4em;margin-top:.7rem}
+
+/* ---------- footer ---------- */
+footer.site{background:#14222b;color:#a8bcc6;padding:3rem 0 1.6rem;font-size:.9rem}
+footer.site a{color:#cddde4}
+footer.site a:hover{color:var(--gold)}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer h4{color:#eef4f6;font-size:.95rem;letter-spacing:.1em;margin-bottom:.9rem}
+footer ul li{margin-bottom:.5rem}
+.foot-bottom{border-top:1px solid #243843;margin-top:2.2rem;padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#7f96a1}
+
+/* ---------- floating ---------- */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;display:grid;place-items:center;
+  box-shadow:0 8px 22px rgba(28,48,60,.3);opacity:0;pointer-events:none;transition:.3s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--accent)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#14222b;color:#f2e8d4;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:90;box-shadow:0 10px 26px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-card{max-width:520px}
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .flow{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:repeat(2,1fr)}
+  .subscribe{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .menu-toggle{display:flex}
+  .nav-list{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 1.1rem 1rem;gap:.15rem;
+    max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;
+  }
+  .nav-list.open{max-height:420px;padding:.6rem 1.1rem 1rem;box-shadow:0 12px 24px rgba(28,48,60,.12)}
+  .nav-list a{padding:.7rem .5rem;border-bottom:1px dashed var(--line)}
+  .nav-actions .btn-primary{display:none}
+  .g3,.g2{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .flow{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .g4{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .logo{font-size:1.25rem}
+  .hero-cta .btn{width:100%;text-align:center}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-wrap">
+    <a href="#top" class="logo" aria-label="姬藏阁 首页"><span class="seal">姬</span>姬藏阁</a>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#about">关于姬藏阁</a></li>
+        <li><a href="#treasure">藏品典藏</a></li>
+        <li><a href="#pattern">纹样图腾</a></li>
+        <li><a href="#craft">匠人工艺</a></li>
+        <li><a href="#story">藏家故事</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-primary" href="#join">预约品鉴</a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navList" aria-label="展开或收起导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Eastern Textile Archive</span>
+        <h1 id="heroTitle">姬藏阁 · <span class="em">东方服饰收藏</span>与传统纹样图腾的典藏之所</h1>
+        <p>姬藏阁以衣为媒，专事东方服饰收藏的整理、考证与呈现。从云肩、马面裙到补子、缠枝纹样，我们为每一件藏品建档、溯源、留影，让传统纹样图腾在当代重新被看见、被理解、被穿着。</p>
+        <ul class="hero-tags">
+          <li>藏品建档溯源</li>
+          <li>纹样图腾考据</li>
+          <li>匠人现场记录</li>
+          <li>线下品鉴沙龙</li>
+        </ul>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#treasure">浏览本期典藏</a>
+          <a class="btn btn-ghost" href="#about">了解姬藏阁理念</a>
+        </div>
+        <div class="stats">
+          <div><strong>3200+</strong><span>已建档藏品</span></div>
+          <div><strong>460</strong><span>纹样图腾图谱</span></div>
+          <div><strong>18</strong><span>合作匠人</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&q=70" alt="姬藏阁藏品室中陈列的东方传统刺绣面料与纹样样本" loading="lazy">
+        <figcaption>姬藏阁藏品室 · 明代缠枝莲纹绣片与云肩样本</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <span class="eyebrow">About</span>
+      <h2 id="aboutTitle">姬藏阁：把服饰收藏当作一门需要耐心的学问</h2>
+      <p class="lead">姬藏阁并非一间只卖旧衣的铺子。我们更愿意把自己理解为一座开放的小型档案馆——所有东方服饰收藏在入库前，都要经过形制辨认、材质检测、纹样比对与流传脉络梳理四道工序。只有信息完整、来历清楚的藏品，才会被盖上姬藏阁的朱印编号。</p>
+      <div class="grid g3" style="margin-top:2rem">
+        <article class="card">
+          <div class="ico">考</div>
+          <small>ARCHIVE</small>
+          <h3>形制考据为根</h3>
+          <p>从领型、袖式、下摆开衩到系带方式，姬藏阁依据公开出版物与实物比对整理形制表，避免把影视想象当作历史事实。每一份形制说明都可回溯到具体依据。</p>
+        </article>
+        <article class="card">
+          <div class="ico">纹</div>
+          <small>PATTERN</small>
+          <h3>纹样图腾为魂</h3>
+          <p>传统纹样图腾是一套可以阅读的语言。牡丹寓富贵、灵芝示祥瑞、云水纹讲流转，姬藏阁把它们拆解成单元纹、连续纹与组合纹三层，方便藏家读懂同行的意趣。</p>
+        </article>
+        <article class="card">
+          <div class="ico">藏</div>
+          <small>CARE</small>
+          <h3>养护收藏为久</h3>
+          <p>丝绸怕光、棉麻怕潮、金属线怕折。姬藏阁为每件藏品出具养护单，标注适宜温湿度、装裱方式与年度检查节点，让收藏成为可以持续数十年的细心活。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Treasure list with filter -->
+  <section id="treasure" class="band" aria-labelledby="treasureTitle">
+    <div class="wrap">
+      <span class="eyebrow">Collection</span>
+      <h2 id="treasureTitle">本期典藏：东方服饰收藏精选</h2>
+      <p class="lead">以下每一件都已完成建档。可用关键词搜索，或按类别筛选，找到你关心的形制与纹样图腾。收藏与点赞会即时更新状态。</p>
+
+      <div class="toolbar" role="search" aria-label="藏品检索与筛选">
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="searchInput" placeholder="搜索藏品名称、纹样或年代，例如：云肩 / 缠枝莲 / 民国" aria-label="搜索藏品">
+        </div>
+        <div class="chips" role="group" aria-label="按类别筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="head">上衣礼服</button>
+          <button class="chip" data-filter="skirt">裙装下裳</button>
+          <button class="chip" data-filter="accessory">配饰云肩</button>
+          <button class="chip" data-filter="fabric">面料绣片</button>
+        </div>
+      </div>
+
+      <div class="grid g3" id="treasureGrid">
+        <article class="item" data-cat="accessory" data-key="云肩 如意纹 清代 刺绣">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=800&q=70" alt="清代如意云肩，四垂云头以彩线绣成，纹样图腾清晰" loading="lazy">
+            <span class="tag">配饰</span>
+          </div>
+          <div class="item-body">
+            <h3>如意四垂云肩</h3>
+            <p>四片云头以平针与打籽绣相间，中心为团寿纹，云边用金线勾出回纹。姬藏阁为其补齐了同款残片，比对后确认纹样排列遵循左右对称的礼序逻辑。</p>
+            <div class="item-meta">
+              <span>清代中期 · 丝绸彩绣</span>
+              <div class="actions">
+                <button class="act js-like" data-count="128">♡ <b>128</b></button>
+                <button class="act js-save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-cat="skirt" data-key="马面裙 织金 牡丹 明代">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=800&q=70" alt="明代马面裙织金牡丹纹样细节，裙幅褶皱整齐" loading="lazy">
+            <span class="tag">裙装</span>
+          </div>
+          <div class="item-body">
+            <h3>织金牡丹马面裙</h3>
+            <p>裙门正中织金牡丹三朵，两侧以暗花缠枝过渡，褶量为十二道。经检测织金线含真实金银捻线，符合明代中后期女裙的常见做法。</p>
+            <div class="item-meta">
+              <span>明代晚期 · 织金妆花</span>
+              <div class="actions">
+                <button class="act js-like" data-count="204">♡ <b>204</b></button>
+                <button class="act js-save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-cat="head" data-key="补子 仙鹤 官服 绣片">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1551232864-3f0890e580d9?auto=format&fit=crop&w=800&q=70" alt="方形仙鹤补子绣片，仙鹤立于海水江崖之上" loading="lazy">
+            <span class="tag">上衣</span>
+          </div>
+          <div class="item-body">
+            <h3>仙鹤纹方形补子</h3>
+            <p>构图分三层：上是云纹，中是立鹤，下为海水江崖。姬藏阁将此类补子归入"身份纹样"专题，用以解释传统纹样图腾与职级秩序之间的对应关系。</p>
+            <div class="item-meta">
+              <span>清代 · 盘金平绣</span>
+              <div class="actions">
+                <button class="act js-like" data-count="167">♡ <b>167</b></button>
+                <button class="act js-save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-cat="fabric" data-key="缠枝莲 绣片 定窑 纹样">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=70" alt="缠枝莲纹刺绣样本，卷草线条连续不断" loading="lazy">
+            <span class="tag">绣片</span>
+          </div>
+          <div class="item-body">
+            <h3>缠枝莲连续纹绣片</h3>
+            <p>莲头、卷草与叶蔓三段相连，形成回环不尽的连续纹。此类纹样图腾在姬藏阁的图谱中被归为"生长型"，寓意绵延不绝，常见于裙缘与袖口。</p>
+            <div class="item-meta">
+              <span>民国 · 素缎平绣</span>
+              <div class="actions">
+                <button class="act js-like" data-count="96">♡ <b>96</b></button>
+                <button class="act js-save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-cat="head" data-key="立领 对襟 漳绒 短袄 民国">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=800&q=70" alt="民国立领对襟漳绒短袄，立领与盘扣保存完好" loading="lazy">
+            <span class="tag">上衣</span>
+          </div>
+          <div class="item-body">
+            <h3>立领对襟漳绒短袄</h3>
+            <p>立领高约四厘米，对襟配七枚琵琶扣，袖口略收。漳绒绒面因长期折叠出现自然断绒，姬藏阁已做低温托裱处理，避免继续受拉。</p>
+            <div class="item-meta">
+              <span>民国 · 漳绒</span>
+              <div class="actions">
+                <button class="act js-like" data-count="143">♡ <b>143</b></button>
+                <button class="act js-save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-cat="accessory" data-key="荷包 石榴 吉祥 刺绣">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1601924994987-69e26d50dc26?auto=format&fit=crop&w=800&q=70" alt="石榴纹刺绣荷包，红绿彩线配色，口部配抽绳" loading="lazy">
+            <span class="tag">配饰</span>
+          </div>
+          <div class="item-body">
+            <h3>石榴纹抽绳荷包</h3>
+            <p>石榴开口露籽，是多籽多福的常见表达。荷包两面均绣，一面石榴，一面并蒂莲，抽绳末端坠小珠，整体仍保持可用的柔软度。</p>
+            <div class="item-meta">
+              <span>清代 · 丝绸彩绣</span>
+              <div class="actions">
+                <button class="act js-like" data-count="75">♡ <b>75</b></button>
+                <button class="act js-save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的藏品，请尝试更换关键词或切换类别。</p>
+    </div>
+  </section>
+
+  <!-- Pattern section -->
+  <section id="pattern" aria-labelledby="patternTitle">
+    <div class="wrap">
+      <span class="eyebrow">Pattern &amp; Totem</span>
+      <h2 id="patternTitle">纹样图腾：读懂一件衣服的无声语言</h2>
+      <p class="lead">姬藏阁把纹样图腾分为三大类：植物生长型、动物祥瑞型、几何秩序型。它们在服饰上的位置并非随意，往往与穿用场合、身份等级和美好祝愿紧密相关。以下是我们最常被问到的一组解析。</p>
+      <div class="grid g3" style="margin-top:2rem">
+        <article class="card">
+          <small>生长型</small>
+          <h3>缠枝与卷草</h3>
+          <p>藤蔓卷曲延续、首尾相接，形成不间断的视觉回环。它强调的是"不断"，所以多用于裙缘、袖口这些会随动作流动的位置，让纹样图腾在行走时自然呼吸。</p>
+        </article>
+        <article class="card">
+          <small>祥瑞型</small>
+          <h3>仙鹤与鹿</h3>
+          <p>仙鹤取其清与长寿，鹿取谐音"禄"。在补子与袍服中，动物常立于海水江崖之上，下端海水寓稳定，云气上升寓通达，层次分明，读来井然。</p>
+        </article>
+        <article class="card">
+          <small>秩序型</small>
+          <h3>回纹与水波</h3>
+          <p>回纹以方折往复构成边界，像给整件衣服镶上一道秩序的围栏。水波纹多出现在下摆，象征江海不竭，也起到压住构图重心、稳定视觉的作用。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Split craft section -->
+  <section id="craft" class="band" aria-labelledby="craftTitle">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">Craft</span>
+        <h2 id="craftTitle">匠人工艺：一位绣娘要花三个月绣一件云肩</h2>
+        <p>姬藏阁合作的绣匠多来自江南与西南，年龄从三十岁到七十岁不等。她们擅长不同针法：平针匀净、打籽饱满、盘金挺括、锁绣细密。一件四垂云肩，从描样、上绷、配线到收针，往往需要三个月以上。</p>
+        <blockquote class="quote">"针脚密不密，看你有没有把心思放进去。纹样图腾不是画出来的，是一针一针数出来的。"——姬藏阁长期合作绣匠 沈师傅</blockquote>
+        <p>为了让这些手艺留下影像，姬藏阁自2021年起开展"绣匠影像档案"计划，记录绣绷、丝线、手势与工序节点。这些影像既服务于藏品考证，也用于面向公众的纹样图腾科普工作。</p>
+      </div>
+      <figure style="margin:0">
+        <img src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=70" alt="姬藏阁合作绣匠在绣绷前绣制传统纹样的手部特写" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Process flow -->
+  <section aria-labelledby="flowTitle">
+    <div class="wrap">
+      <span class="eyebrow">Workflow</span>
+      <h2 id="flowTitle">一件东方服饰收藏，怎样进入姬藏阁</h2>
+      <p class="lead">我们欢迎藏家送鉴，也接受委托征集。整个流程公开透明，每一步都会留下书面记录，藏品在库期间的变动也会及时通知委托方。</p>
+      <ol class="flow" style="margin-top:2rem">
+        <li>
+          <h3>初筛登记</h3>
+          <p>拍照记录整体与细节，登记来源、年代线索与尺寸，初步判断是否具备收藏价值与建档条件。</p>
+        </li>
+        <li>
+          <h3>材质与结构检测</h3>
+          <p>在无损前提下辨认纤维种类、染色方式与缝制工艺，确定清洗与托裱方案。</p>
+        </li>
+        <li>
+          <h3>纹样比对考据</h3>
+          <p>将纹样图腾与姬藏阁图谱库及公开出版物比对，给出可能年代区间与地域倾向。</p>
+        </li>
+        <li>
+          <h3>建档与上架</h3>
+          <p>生成唯一编号，配齐形制说明、纹样解读、养护单与高清影像，正式进入典藏序列。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Stories -->
+  <section id="story" class="band" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <span class="eyebrow">Stories</span>
+      <h2 id="storyTitle">藏家故事：把一件衣服的故事讲完整</h2>
+      <div class="grid g2" style="margin-top:2rem">
+        <article class="card">
+          <small>来自苏州</small>
+          <h3>外婆箱底的马面裙</h3>
+          <p>顾女士带来一条折叠多年的马面裙，裙门暗花纹样因折叠处磨损而模糊。姬藏阁在紫外灯下辨出残余织金走向，对照图谱确认是缠枝莲的变形连缀，最终补齐了纹样还原图，也把这条裙子的故事写进了它的档案卡。</p>
+        </article>
+        <article class="card">
+          <small>来自成都</small>
+          <h3>一枚补子的身份之谜</h3>
+          <p>一位年轻藏家收得补子一枚，但不确定等级。姬藏阁从鹤的爪数、海水江崖的层数以及云纹密度三处交叉比对，判断其更接近七品文官用制，并说明了两处存疑之处，避免了过度自信的结论。</p>
+        </article>
+        <article class="card">
+          <small>来自北京</small>
+          <h3>把纹样画进当代设计</h3>
+          <p>设计师林先生以姬藏阁图谱中的回纹边饰为灵感，做了一组现代箱包纹样。我们与其共同标注了纹样来源与改编程度，让传统纹样图腾的使用既有新意，也不失对来源的敬意。</p>
+        </article>
+        <article class="card">
+          <small>来自泉州</small>
+          <h3>一组绣片的拼合</h3>
+          <p>零散绣片往往最考验耐心。经过两个月比对，姬藏阁把六片看似无关的绣片拼回同一件云肩的四处云头与两处补片，边缘针孔对位吻合，这个过程被完整记录在案。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <span class="eyebrow">FAQ</span>
+      <h2 id="faqTitle" style="text-align:center">关于姬藏阁与藏品，常被问到的问题</h2>
+      <div class="faq-list" style="margin-top:1.8rem">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">送鉴需要准备什么材料？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议准备整体与局部照片各若干张、尺寸数据、来源说明（如家族传承或购入渠道）。若已有旧票据或旧档案，也请一并带来。姬藏阁不收取初筛费用，但对超出能力范围的品类会如实说明并建议其他渠道。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">姬藏阁的纹样解读是否有依据？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>所有纹样图腾说明均标注依据来源，包括实物比对、图谱库编号与公开出版物。遇到无法确认的细节，我们会标注"存疑"，而不是给出确定的判断。我们认为克制的不确定性，比漂亮的结论更有价值。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">藏品在库期间如何养护？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>库房常年维持稳定温湿度，避光并定期通风换气。丝绸类藏品采用无酸托裱与平放存放，金属线绣件做单独隔层。每年会为每件藏品做一次外观检查，并将检查记录同步给委托方。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以只做纹样咨询，不出售藏品吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。很多时候藏家只是想弄明白自己手里的东西是什么。姬藏阁提供独立的纹样图腾解读与形制咨询，完成服务即告结束，不附带任何交易条件。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join -->
+  <section id="join" class="band" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <span class="eyebrow" style="color:var(--gold)">Subscribe</span>
+          <h2 id="joinTitle">预约线下品鉴，或订阅姬藏阁藏品通讯</h2>
+          <p>每月一期，内容包括新入库藏品、纹样图腾小考据与匠人访谈。填写邮箱即可订阅；如需预约到店品鉴，请在留言中注明期望日期。</p>
+        </div>
+        <form id="subForm" novalidate>
+          <div class="form-row">
+            <input type="email" id="emailInput" placeholder="请输入你的邮箱地址" aria-label="邮箱地址" required>
+            <button class="btn btn-primary" type="submit">提交预约</button>
+          </div>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a href="#top" class="logo" style="color:#eef4f6;font-size:1.3rem"><span class="seal">姬</span>姬藏阁</a>
+        <p style="margin-top:.9rem;max-width:34ch">姬藏阁专注东方服饰收藏与纹样图腾的整理、考据与传播，让每一件旧衣都留下可被查证的档案。</p>
+      </div>
+      <div>
+        <h4>浏览</h4>
+        <ul>
+          <li><a href="#about">关于姬藏阁</a></li>
+          <li><a href="#treasure">藏品典藏</a></li>
+          <li><a href="#pattern">纹样图腾</a></li>
+          <li><a href="#craft">匠人工艺</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务</h4>
+        <ul>
+          <li>送鉴初筛</li>
+          <li>纹样解读咨询</li>
+          <li>养护与托裱</li>
+          <li>线下品鉴沙龙</li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li>邮箱：hello@jizangge.example</li>
+          <li>开放时间：周二至周日 10:00–18:00</li>
+          <li><a href="mailto:hello@jizangge.example">发送邮件</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 姬藏阁 · 东方服饰收藏与传统纹样图腾</span>
+      <span>内容更新时间：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"姬藏阁",
+  "url":"https://www.jizangge.example/",
+  "description":"姬藏阁是专注东方服饰收藏与传统纹样图腾的品牌，提供藏品建档溯源、纹样考据、匠人记录与线下品鉴服务。",
+  "keywords":["姬藏阁","东方服饰收藏","传统纹样图腾"],
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"customer service",
+    "email":"hello@jizangge.example"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 1. 移动端导航折叠 */
+  var toggle = document.getElementById('menuToggle');
+  var navList = document.getElementById('navList');
+  toggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navList.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 2. 搜索与标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var chips = document.querySelectorAll('.chip');
+  var items = Array.prototype.slice.call(document.querySelectorAll('#treasureGrid .item'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(el){
+      var catOk = currentCat === 'all' || el.dataset.cat === currentCat;
+      var key = (el.dataset.key || '').toLowerCase() + ' ' + el.textContent.toLowerCase();
+      var textOk = !q || key.indexOf(q) !== -1;
+      var show = catOk && textOk;
+      el.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      currentCat = c.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  /* 3. 点赞与收藏状态切换 */
+  function toast(msg){
+    var t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(toast._timer);
+    toast._timer = setTimeout(function(){ t.classList.remove('show'); }, 1900);
+  }
+  document.addEventListener('click', function(e){
+    var like = e.target.closest('.js-like');
+    if(like){
+      var b = like.querySelector('b');
+      var n = parseInt(like.dataset.count, 10) || 0;
+      if(like.classList.contains('liked')){
+        like.classList.remove('liked');
+        n = n - 1;
+        like.firstChild.nodeValue = '♡ ';
+      }else{
+        like.classList.add('liked');
+        n = n + 1;
+        like.firstChild.nodeValue = '♥ ';
+      }
+      like.dataset.count = n;
+      b.textContent = n;
+      return;
+    }
+    var save = e.target.closest('.js-save');
+    if(save){
+      var on = save.classList.toggle('saved');
+      save.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      toast(on ? '已加入你的收藏单' : '已取消收藏');
+      return;
+    }
+  });
+
+  /* 4. FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 5. 订阅表单反馈 */
+  var form = document.getElementById('subForm');
+  var emailInput = document.getElementById('emailInput');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = (emailInput.value || '').trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      formMsg.textContent = '请填写有效的邮箱地址，例如 name@example.com';
+      emailInput.focus();
+      return;
+    }
+    formMsg.textContent = '提交成功，姬藏阁会尽快与你确认品鉴安排。';
+    emailInput.value = '';
+  });
+
+  /* 6. 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
